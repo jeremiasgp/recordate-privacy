@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Recordate: privacidad / privacy" />
+    <title>Recordate | Privacidad / Privacy</title>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f5f5f0;
+        color: #303d35;
+        font:
+          1.125rem/1.7 system-ui,
+          sans-serif;
+      }
+      header,
+      main,
+      footer {
+        max-width: 52rem;
+        margin: auto;
+        padding: 1.5rem;
+      }
+      h1 {
+        font-size: clamp(2rem, 8vw, 3rem);
+        margin: 0;
+      }
+      h2,
+      h3 {
+        line-height: 1.3;
+        overflow-wrap: anywhere;
+      }
+      h3 {
+        margin-top: 2rem;
+        font-size: 1.35rem;
+      }
+      a {
+        color: #365642;
+        text-underline-offset: 0.2em;
+      }
+      a:focus-visible {
+        outline: 3px solid #536b5a;
+        outline-offset: 5px;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-top: 1rem;
+      }
+      nav a {
+        display: inline-block;
+        padding: 0.65rem;
+      }
+      section {
+        background: #fff;
+        border: 1px solid #c4cec3;
+        border-radius: 0.75rem;
+        padding: clamp(1rem, 4vw, 2rem);
+        margin-bottom: 2rem;
+        scroll-margin-top: 1rem;
+      }
+      p {
+        overflow-wrap: anywhere;
+      }
+      .status {
+        padding: 1rem;
+        background: #dce5d9;
+      }
+      footer {
+        font-size: 1rem;
+      }
+      @media print {
+        body {
+          background: white;
+        }
+        section {
+          border: 0;
+          padding: 0;
+        }
+        nav {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Recordate</h1>
+      <nav aria-label="Idioma / Language">
+        <a href="#es" lang="es">Español</a><a href="#en" lang="en">English</a>
+      </nav>
+    </header>
+    <main>
+      <section id="es" lang="es" aria-labelledby="title-es">
+        <h2 id="title-es">Recordate — Política de privacidad</h2>
+        <p class="status">Fecha de entrada en vigor: 2026-12-18</p>
+        <p>
+          Responsable: <strong>Jeremiasgp Dev</strong>, desarrollador
+          individual. Contacto público:
+          <strong>jeremiasgp.dev@gmail.com</strong>.
+        </p>
+        <h3>Tus notas y preferencias</h3>
+        <p>
+          Recordate permite guardar notas, etiquetas, favoritos, recordatorios y
+          preferencias de idioma y apariencia en el almacenamiento local de la
+          aplicación. No necesitás una cuenta. No operamos un backend para
+          recibir o sincronizar tus notas. No usamos su contenido para
+          publicidad o analítica.
+        </p>
+        <p>
+          Las notas se guardan en una base SQLite dentro del espacio privado de
+          la app. Ese aislamiento no equivale a cifrado propio de la base de
+          datos. La protección del dispositivo y las personas que pueden
+          desbloquearlo también importan.
+        </p>
+        <h3>Recordatorios y permisos</h3>
+        <p>
+          Si activás recordatorios, Android recibe el título y contenido de la
+          nota para mostrar una notificación local. El texto puede aparecer en
+          la pantalla bloqueada, el historial de notificaciones u otras
+          superficies que controles desde Android. Podés denegar el permiso y
+          seguir usando las notas, pausar recordatorios y cambiar la visibilidad
+          o desactivar las notificaciones en los ajustes del sistema.
+        </p>
+        <p>
+          La entrega depende de permisos, energía y restricciones de Android. Al
+          editar, pausar o borrar se intenta actualizar o cancelar los avisos
+          futuros; los fallos se muestran para reintentar. Un aviso ya mostrado
+          puede requerir que lo borres desde Android.
+        </p>
+        <h3>Backups que elegís crear o importar</h3>
+        <p>
+          Exportar crea un archivo JSON con tus notas, etiquetas, relaciones,
+          horarios y preferencias en la carpeta que elijas mediante Android. Es
+          un archivo legible, sin cifrado propio. El proveedor de almacenamiento
+          elegido puede sincronizarlo o tratarlo según sus condiciones.
+          Recordate no realiza una subida a servicios propios.
+        </p>
+        <p>
+          Importar lee el archivo que selecciones, lo valida y pide confirmación
+          antes de reemplazar todos los datos locales. Los recordatorios
+          importados quedan pausados. El archivo original y otras copias fuera
+          de la app no se eliminan al importar.
+        </p>
+        <h3>Conservación y eliminación</h3>
+        <p>
+          Podés editar y borrar notas, etiquetas y recordatorios desde la
+          aplicación. Borrar una etiqueta conserva sus notas. Desinstalar
+          elimina el almacenamiento privado de la app según el funcionamiento de
+          Android; conservá primero un backup si querés recuperarlo. Los
+          archivos exportados y las copias que hayas guardado en otros lugares
+          deben eliminarse por separado.
+        </p>
+        <p>
+          Recordate configura exclusiones del backup automático y la
+          transferencia de datos de Android. No ofrece garantías sobre
+          herramientas de extracción externas o comportamientos particulares de
+          fabricantes. Una exportación manual es una decisión separada que
+          controlás vos.
+        </p>
+        <h3>Contacto y cambios</h3>
+        <p>
+          Podés contactar a <strong>jeremiasgp.dev@gmail.com</strong> para
+          preguntas sobre esta política. El responsable no tiene acceso remoto
+          al contenido local de tus notas. Los cambios de esta política se
+          acompañarán de una fecha de actualización.
+        </p>
+      </section>
+      <section id="en" lang="en" aria-labelledby="title-en">
+        <h2 id="title-en">Recordate — Privacy policy</h2>
+        <p class="status">Effective date: 2026-12-18</p>
+        <p>
+          Responsible party: <strong>Jeremiasgp Dev</strong>, individual
+          developer. Public contact: <strong>jeremiasgp.dev@gmail.com</strong>.
+        </p>
+        <h3>Your notes and preferences</h3>
+        <p>
+          Recordate stores notes, tags, favorites, reminders, language and
+          appearance preferences in the app's local storage. You do not need an
+          account. We do not operate a backend that receives or syncs your
+          notes. We do not use their content for advertising or analytics.
+        </p>
+        <p>
+          Notes are stored in a SQLite database inside the app's private storage
+          area. That isolation is not dedicated database encryption. Your
+          device's protection and who can unlock it also matter.
+        </p>
+        <h3>Reminders and permissions</h3>
+        <p>
+          When you activate reminders, Android receives the note's title and
+          content to display a local notification. Text can appear on the lock
+          screen, in notification history or on other surfaces you control
+          through Android. You can deny permission and keep using notes, pause
+          reminders, and change visibility or disable notifications in system
+          settings.
+        </p>
+        <p>
+          Delivery depends on Android permissions, power management and
+          restrictions. Editing, pausing or deleting attempts to update or
+          cancel future notifications; failures are shown for retry. You may
+          need to clear an already displayed notification through Android.
+        </p>
+        <h3>Backups you choose to create or import</h3>
+        <p>
+          Export creates a JSON file containing notes, tags, relationships,
+          schedules and preferences in a folder you select through Android. The
+          file is readable and has no dedicated encryption. Your chosen storage
+          provider may sync or process it under its own terms. Recordate does
+          not upload it to services we operate.
+        </p>
+        <p>
+          Import reads your selected file, validates it and asks for
+          confirmation before replacing all local data. Imported reminders are
+          paused. Importing does not delete the original file or copies outside
+          the app.
+        </p>
+        <h3>Retention and deletion</h3>
+        <p>
+          You can edit and delete notes, tags and reminders in the app. Deleting
+          a tag preserves its notes. Uninstalling removes the app's private
+          storage according to Android's behavior; export a backup first if you
+          want to recover your data. Exported files and copies kept elsewhere
+          must be deleted separately.
+        </p>
+        <p>
+          Recordate configures exclusions from Android's automatic backup and
+          device data transfer. It cannot guarantee how external extraction
+          tools or manufacturer customizations behave. Manual export is a
+          separate choice you control.
+        </p>
+        <h3>Contact and changes</h3>
+        <p>
+          Contact <strong>jeremiasgp.dev@gmail.com</strong> with questions about
+          this policy. The responsible party has no remote access to your
+          locally stored notes. Changes to this policy will include an updated
+          date.
+        </p>
+      </section>
+    </main>
+    <footer>Jeremiasgp Dev</footer>
+  </body>
+</html>
